@@ -1,0 +1,12 @@
+event_id,user_id,event_type,event_date
+e1,u101,click,2026-01-01
+e2,u102,view,2026-01-01
+e1,u101,click,2026-01-01
+e3,,purchase,2026-01-02
+e4,u103,purchase,2026-01-02
+
+
+
+
+
+
